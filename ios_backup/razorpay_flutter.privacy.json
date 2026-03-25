@@ -1,0 +1,10 @@
+{
+    "version": "1.0",
+    "dataCollection": [
+        {
+            "dataType": "payment info",
+            "purpose": "payment processing",
+            "collected": true
+        }
+    ]
+}

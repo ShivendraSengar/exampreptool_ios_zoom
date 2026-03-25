@@ -1,0 +1,10 @@
+{
+    "version": "1.0",
+    "dataCollection": [
+        {
+            "dataType": "none",
+            "purpose": "video playback",
+            "collected": false
+        }
+    ]
+}

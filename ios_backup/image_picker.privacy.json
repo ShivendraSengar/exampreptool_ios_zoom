@@ -1,0 +1,10 @@
+{
+    "version": "1.0",
+    "dataCollection": [
+        {
+            "dataType": "photos",
+            "purpose": "user content",
+            "collected": true
+        }
+    ]
+}

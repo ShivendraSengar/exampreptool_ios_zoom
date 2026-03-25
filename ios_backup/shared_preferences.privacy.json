@@ -1,0 +1,10 @@
+{
+    "version": "1.0",
+    "dataCollection": [
+        {
+            "dataType": "app settings",
+            "purpose": "app functionality",
+            "collected": true
+        }
+    ]
+}
